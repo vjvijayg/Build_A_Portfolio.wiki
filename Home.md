@@ -13,7 +13,7 @@ Second Carousal-slide screenshot of my Portfolio (The image is zoomed version of
 
 ![Project screenshot2](https://github.com/vjvijayg/Build_A_Portfolio/blob/master/Screenshots/Screenshot2.png)
 
-Projects details in My Portfolio screenshot
+Projects details in in Featured work section
 
 ![Project screenshot3](https://github.com/vjvijayg/Build_A_Portfolio/blob/master/Screenshots/Screenshot3.png)
 
