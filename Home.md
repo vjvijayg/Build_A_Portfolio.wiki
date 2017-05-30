@@ -1,7 +1,7 @@
 ## Welcome to the My portfolio! which is the part of the [Full Stack Web Developer Nanodegree course](https://www.udacity.com/course/full-stack-web-developer-nanodegree--nd004)
 
 ### About Project
-Developed responsive website that will display images of my portfolio in carousal mode, provides descriptions and links to each of the projects source code.
+Developed responsive website that will display images of my portfolio in carousel mode, provides descriptions and links to each of the projects source code.
 
 First Carousal-slide screenshot of my Portfolio
 
